@@ -2,21 +2,18 @@
 
 Never used git/github before? More help at the bottom of this page.
 
-
-# Super-quick contributor guide
+## Super-quick contributor guide
 
 1. Get [issue](https://github.com/orgs/OpenDataScotland/projects/3)
     - Find the issue you're working on OR create a new one.
 
-2. Create branch from issue:
-    - (Skip this step if you have already forked the repo youare working on) In the repo's issue webpage, on the top navigation bar, click the _Code_ navigation item and click the _Fork_ button in the top right
-    - Check that you are happy with the repository name and optionally make sure that "Copy the `main`` branch only" is checked. Then click _Create fork_.
-    - Create a new branch by clicking on the _main_ dropdown in the top left below the repository name and type the name of your new branch into the text box (we suggest naming your branches `issue_no-issue-name` e.g. `123-aberdeen-scraper`). Then click the _Create branch: ... from main_ entry that appears in the branch list.
-    - Fetch and checkout to new branch
+2. Fork the repo and create a branch:
+    - On the repo's GitHub page, click _Fork_ in the top right (skip this if you've already forked it)
+    - Clone your fork, then create and checkout to a new branch. We suggest naming it `issue_no-issue-name` e.g. `123-aberdeen-scraper`
 
 3. Make changes in branch  
     - Add and commit changes
-    - If working in python, format code in Black before push using `python Black <filename>`
+    - If working in python, format code in Black before push using `python -m black <filename>`
     - Push to branch
 
 4. Create pull request
@@ -24,33 +21,42 @@ Never used git/github before? More help at the bottom of this page.
     - Resolve merge conflicts (if any)
     - Let tests run, resolve issues if any
     - Request a reviewer (optional: somebody will pick it up but if you have had prior discussions with a repo admin go ahead and request their review)
- 
- 5. Wait
+
+5. Wait
     - Reviewer will review/request changes/ merge PR
     - Reviewer to merge and delete branch
-    - Please be patient - this project is maintained by volunteers and sometimes we can't get a spare minute. But do please (gently) nudge us on slack if you feel the PR may have been forgotten. Another reviewer may be able to pick it up.
-    
+    - Please be patient - this project is maintained by volunteers and sometimes we can't get a spare minute. But do please (gently) nudge us on Slack or in the comments if you feel the PR may have been forgotten. Another reviewer may be able to pick it up.
+
 6. Enjoy that contributor feeling!
     - The pipeline refreshes every Friday lunchtime, your contribution may not show up until then.
 
-Note: all contributions should be through pull request + 1 reviewer. The only exception to this is when a hot-fix is needed to restore critical function.
+Note: all contributions should be through pull request and reviewed by a maintainer. The only exceptions to this are a maintainer's own pull requests, and when a hot-fix is needed to restore critical function.
 
+## Using AI tools
 
-# More detailed contributor guide
-Thanks to @gavbarnett for writing this section
+You're welcome to use AI tools when contributing, and we use them too. We ask that:
+
+- **You tell us.** Say in the PR what you used AI for.
+- **You understand it.** Review and test the change yourself before submitting, and be ready to explain it and respond to feedback.
+- **You write the PR description.** Tell us in your own words what you changed and why. Rough is fine, and so is using AI for translation or accessibility.
+
+Please **don't submit PRs through autonomous agents**, or pass our review comments to an AI and paste back its answers. Open Data Scotland is run by volunteers. We have very limited review time, and want to spend it working with people. We may close PRs that don't follow our guidelines on AI usage.
+
+## More detailed contributor guide
+
+Thanks to [@gavbarnett](https://github.com/gavbarnett) for writing this section
+
 1. Fork this project
 
     This will create a clone of the project into your personal online GitHub account.
 
     Normally you should fork from the head of 'main' unless you're purposefully contribution to an existing branch.
 
-
 2. Create a branch on your fork of the project immediately.
 
-    Name the branch based on the feature/fix you are about to add (branch naming format? "BR_Fancy-new-feature"). Each branch should try to add only one logical feature/fix. If you want to do multiple things then make a separate branch for each.
+    Name the branch based on the feature/fix you are about to add (we suggest `issue_no-issue-name` e.g. `123-aberdeen-scraper`). Each branch should try to add only one logical feature/fix. If you want to do multiple things then make a separate branch for each.
 
     This means when you later issue a pull request (PR) from this branch and you are asked to make changes these are all inside a branch. This allows you to work on multiple features and PRs in parallel without conflicts.
-
 
 3. Make your changes in the branch
 
@@ -60,12 +66,11 @@ Thanks to @gavbarnett for writing this section
 
     We use [Black](https://black.readthedocs.io/en/stable/) to format our Python code in order to adopt a PEP-8 compatible way of unambiguously formatting code. Once you have finished with your code changes, please install Black using `pip install black` and then run it from the root project directory using `black .` or `python -m black .`.
 
-<!-- TODO: We need to automate running Black on PR open or merge as per https://github.com/OpenDataScotland/the_od_bods/issues/118 -->
-
+    <!-- TODO: We need to automate running Black on PR open or merge as per https://github.com/OpenDataScotland/the_od_bods/issues/118 -->
 
 4. Issue PR or Draft PR
 
-    First ensure your project fork/branch is up to date with this repo. Do this by updating your 'main' branch from 'upstream remote' then update your feature branch from 'main'. This keeps your 'main' aligned with ours.(I need to check that's correct).
+    First ensure your project fork/branch is up to date with this repo. Do this by updating your 'main' branch from 'upstream remote' then update your feature branch from 'main'. This keeps your 'main' aligned with ours.
 
     Check your code still works as before then do either:
 
@@ -73,7 +78,6 @@ Thanks to @gavbarnett for writing this section
 
     B) If you would like a review, guidance, or help completing a feature/fix you can instead issue a Draft PR from your branch to this project.
 
-
-
 ### Need more guidance?
+
 This [repo](https://github.com/firstcontributions/first-contributions) walks through the process for forking, branching, and submitting PRs, or contact one of the team on [Slack: Open Data Scotland](https://join.slack.com/t/opendatascotland/shared_invite/zt-yfcc64tg-xIF1cOxkWbKZqI8ZBPzkGg) #ods-website
